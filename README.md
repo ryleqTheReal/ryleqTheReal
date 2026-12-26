@@ -6,7 +6,7 @@
 
 <a href="https://wakatime.com/@ryleq">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark-f535dc82de.svg">
-    <img src="assets/wakatime-light-d7172b53d6.svg" alt="WakaTime coding activity">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark-738e6365ea.svg">
+    <img src="assets/wakatime-light-1ef6b9ec05.svg" alt="WakaTime coding activity">
   </picture>
 </a>
